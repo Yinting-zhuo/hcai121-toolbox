@@ -2,7 +2,7 @@ import streamlit as st
 from toolbox.grade_calculator_yinting import weighted_average, required_final_score
 
 st.title("Grade Calculator")
-st.caption("Yinting Zhuo")
+st.caption("by Yinting Zhuo")
 
 st.header("Weighted Average")
 
